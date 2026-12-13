@@ -1,0 +1,3 @@
+# Keep every file byte for byte (no line-ending conversion),
+# so code/data/SHA256SUMS.txt verifies on every platform.
+* -text

@@ -12,6 +12,7 @@ authors:
     given-names: Ruiheng
 license: MIT
 repository-code: "https://github.com/seanyan622/edge-genai-contract"
+doi: 10.5281/zenodo.25157859
 preferred-citation:
   type: conference-paper
   title: "Optimal Contract Design for Edge-Assisted Generative AI with Autoregressive Inference"

@@ -3,6 +3,7 @@
 Wanyu Qiu, Wencan Li, Xiao Yang, Ruiheng Li. *AAAI Conference on Artificial Intelligence (AAAI-27).*
 
 - **Extended version** (main text and technical appendix): [`paper/extended.pdf`](paper/extended.pdf)
+- **Archived code and data** (Zenodo; this DOI always resolves to the latest version): [10.5281/zenodo.25157859](https://doi.org/10.5281/zenodo.25157859)
 - Proceedings version: link to follow once the AAAI-27 proceedings are online.
 
 This repository holds the code and data behind the paper: the closed-form contracts (complete
