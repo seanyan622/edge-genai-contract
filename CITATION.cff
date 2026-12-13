@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Optimal Contract Design for Edge-Assisted Generative AI with Autoregressive Inference"
+authors:
+  - family-names: Qiu
+    given-names: Wanyu
+  - family-names: Li
+    given-names: Wencan
+  - family-names: Yang
+    given-names: Xiao
+  - family-names: Li
+    given-names: Ruiheng
+license: MIT
+repository-code: "https://github.com/seanyan622/edge-genai-contract"
+preferred-citation:
+  type: conference-paper
+  title: "Optimal Contract Design for Edge-Assisted Generative AI with Autoregressive Inference"
+  authors:
+    - family-names: Qiu
+      given-names: Wanyu
+    - family-names: Li
+      given-names: Wencan
+    - family-names: Yang
+      given-names: Xiao
+    - family-names: Li
+      given-names: Ruiheng
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "AAAI-27"
+  year: 2027

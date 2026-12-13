@@ -1,0 +1,131 @@
+{
+ "n_calib": 88,
+ "n_test": 600,
+ "batches_dropped": 2,
+ "fit_aware": {
+  "alpha": 0.01089236536428329,
+  "xi": 2.0387244354398793e-06,
+  "mape_calib": 0.2041256264231163
+ },
+ "fit_blind": {
+  "alpha": 0.011716126817095211,
+  "xi": 2.0698557109009317e-06,
+  "mape_calib": 0.19231727838426435
+ },
+ "hit_aware": 0.7166666666666667,
+ "hit_blind": 0.7183333333333334,
+ "ratio_aware": [
+  0.7915980611280435,
+  0.9162037327217223,
+  1.5088077098977681
+ ],
+ "ratio_blind": [
+  0.7929236706142425,
+  0.9246380360092128,
+  1.5191045536994394
+ ],
+ "by_xout_tercile": [
+  {
+   "xout_range": [
+    167.0,
+    558.0
+   ],
+   "hit_aware": 0.745,
+   "hit_blind": 0.77,
+   "median_late_blind_pct": -6.600707313142218
+  },
+  {
+   "xout_range": [
+    590.0,
+    1058.0
+   ],
+   "hit_aware": 0.765,
+   "hit_blind": 0.76,
+   "median_late_blind_pct": -9.541809531921587
+  },
+  {
+   "xout_range": [
+    1060.0,
+    2530.0
+   ],
+   "hit_aware": 0.64,
+   "hit_blind": 0.625,
+   "median_late_blind_pct": -5.548885920805269
+  }
+ ],
+ "by_xin": [
+  {
+   "xin_median": NaN,
+   "hit_aware": NaN,
+   "hit_blind": NaN
+  },
+  {
+   "xin_median": 737.0,
+   "hit_aware": 0.609375,
+   "hit_blind": 0.625
+  },
+  {
+   "xin_median": 1481.0,
+   "hit_aware": 0.7338709677419355,
+   "hit_blind": 0.7258064516129032
+  },
+  {
+   "xin_median": 2981.0,
+   "hit_aware": 0.625,
+   "hit_blind": 0.6339285714285714
+  },
+  {
+   "xin_median": 4098.0,
+   "hit_aware": 0.809322033898305,
+   "hit_blind": 0.8050847457627118
+  }
+ ],
+ "economics": {
+  "0.7": {
+   "WI": {
+    "profit_on_time": 26001.206476991607,
+    "late_share": 0.2833333333333333,
+    "profit_credit_10": 24316.176122471006,
+    "profit_credit_25": 21788.630590690103,
+    "profit_credit_100": 9150.90293178559
+   },
+   "WI-blind": {
+    "profit_on_time": 26349.592513052172,
+    "late_share": 0.2816666666666667,
+    "profit_credit_10": 24622.092207528538,
+    "profit_credit_25": 22030.841749243085,
+    "profit_credit_100": 9074.58945781583
+   },
+   "SC": {
+    "profit_on_time": 23458.35259239248,
+    "late_share": 0.2833333333333333,
+    "profit_credit_10": 21849.490869481673,
+    "profit_credit_25": 19436.198285115468,
+    "profit_credit_100": 7369.735363284437
+   }
+  },
+  "0.28": {
+   "WI": {
+    "profit_on_time": 157923.0959264182,
+    "late_share": 0.2833333333333333,
+    "profit_credit_10": 152436.3005619299,
+    "profit_credit_25": 144206.10751519745,
+    "profit_credit_100": 103055.14228153523
+   },
+   "WI-blind": {
+    "profit_on_time": 158271.48196247895,
+    "late_share": 0.2816666666666667,
+    "profit_credit_10": 152664.8936973586,
+    "profit_credit_25": 144255.0112996781,
+    "profit_credit_100": 102205.59931127552
+   },
+   "SC": {
+    "profit_on_time": 155228.08991882484,
+    "late_share": 0.2833333333333333,
+    "profit_credit_10": 149778.8934045378,
+    "profit_credit_25": 141605.09863310726,
+    "profit_credit_100": 100736.12477595448
+   }
+  }
+ }
+}
